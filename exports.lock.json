@@ -367,17 +367,17 @@
     },
     "published": {
       "README.md": {
-        "size": 2666,
-        "blob_id": "68fb7205cd33059af68cdd85e743b2cb41ec7f6e"
+        "size": 3200,
+        "blob_id": "15125563011018d22a4e4b94cecc63f4be91a262"
       },
       "merges.txt": {
         "size": 524657,
         "blob_id": "bbfec752c9a675946c6dce106def6f35c882dcc2"
       },
       "text_model.onnx": {
-        "size": 253812304,
-        "sha256": "ec9cfa29fc10a5c6dd5e7efd3b4aab7351a1961a134721622e5eaa57dd44981f",
-        "blob_id": "71aa223d6509d020afc4d672473f9c960cc6b5ee"
+        "size": 253806442,
+        "sha256": "88742a6c05ae5f17d4b12af62af3f45a2f5716e149e79d1d302e389cd8ed360f",
+        "blob_id": "2bfc0bbd84d2b2f5d95ae8617c8c5992855c0929"
       },
       "vision_model.onnx": {
         "size": 351484834,
