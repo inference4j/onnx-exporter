@@ -1394,6 +1394,68 @@
     },
     "exported_at": "2026-02-28T16:00:59+00:00"
   },
+  "g2p-en-us": {
+    "repo_id": "inference4j/g2p-en-us",
+    "source": {
+      "type": "hf",
+      "repo": "PeterReid/graphemes_to_phonemes_en_us",
+      "revision": "a5631b285d18d59483c32c0c3379cb9fac924f4b"
+    },
+    "provenance": "inferred",
+    "tracked": {
+      "config.json": {
+        "size": 1257,
+        "blob_id": "f6f03c4cb8deed1f2ff51ca861b83514854e324e"
+      },
+      "generation_config.json": {
+        "size": 191,
+        "blob_id": "c0710cf2fbcc9bf0e8bf71de6b0a032b6ee2df6e"
+      },
+      "model.safetensors": {
+        "size": 3011692,
+        "sha256": "dc4a02e62d4fcb4bb4097ecf00db89b8e1a12a549a52ab6adfbba220b80a55c5",
+        "blob_id": "b48ab3699ffc71560b23a93bcc643e3b4a406bfb"
+      }
+    },
+    "published": {
+      "README.md": {
+        "size": 6277,
+        "blob_id": "108f1ded93ae0168df13f47fa707176ed229f25f"
+      },
+      "cmu_misaki_us.json": {
+        "size": 3418388,
+        "blob_id": "d7e24d3f5bd6647a5c0598b33265fc898b5007b7"
+      },
+      "config.json": {
+        "size": 1184,
+        "blob_id": "7c2b003e31067a2067ab2cb4aa85f697004957fa"
+      },
+      "decoder_model.onnx": {
+        "size": 1742794,
+        "sha256": "8f96b0e643b8151546870add013a71872890a60ff42ca485986e8ed7505feef8",
+        "blob_id": "9ded3437610872be58d5ac5f83d7456e5a1249cc"
+      },
+      "decoder_with_past_model.onnx": {
+        "size": 1606698,
+        "sha256": "fd294be9743b3bd25d438e78a623c03fd87d3555bc07964e5b10650f813d105c",
+        "blob_id": "557b797f3ebcfb4d9bfe84ef72c125c7a4f14352"
+      },
+      "encoder_model.onnx": {
+        "size": 1406255,
+        "sha256": "b3d5dda90c8120ef30f21301e6a4d1bddbdb4a4e91258e0e1e4bc3958f570b6b",
+        "blob_id": "36f74e518f1ad7418b1716dee0784826dd1d14ad"
+      },
+      "us_gold.json": {
+        "size": 3000469,
+        "blob_id": "8ef4bdc43cf8e29a8d259e674f3c3d60e1b0376b"
+      },
+      "us_silver.json": {
+        "size": 3099517,
+        "blob_id": "121ba0c4a4ed40d284a58f9fd1fcaa2003613df0"
+      }
+    },
+    "exported_at": "2026-12-02T19:01:15+00:00"
+  },
   "gliner-pii-base-v1.0": {
     "repo_id": "inference4j/gliner-pii-base-v1.0",
     "source": {
