@@ -15,7 +15,9 @@ contract: treat changes to it like an API change.
 
 ## Git Rules
 
-- **STRICTLY PROHIBITED: never run any `git` command without asking permission first — including in auto mode / auto-accept, and including read-only commands.** Ask, wait for an explicit answer, then run it. Auto mode does not grant git permission. This applies to every git operation without exception: `commit`, `push`, `tag`, `checkout`, `branch`, `merge`, `rebase`, `cherry-pick`, `reset`, `status`, `log`, `diff`, and anything else. The same applies to `gh` commands that create, modify, or merge anything (PRs, releases, tags, issue comments).
+- Git and `gh` commands for normal work run without asking: branches, commits, pushing a feature branch, opening
+  PRs, issue comments. **Ask first** before pushing to `main`, force-pushing, deleting a remote branch, or merging a
+  PR.
 - **NEVER** push directly to main. Always use a feature branch and create a PR.
 - **NEVER** add `Co-Authored-By` lines to commit messages.
 - **NEVER** add `Generated with ...`, "Created by <agent>" or any other self-attribution to PRs, commits, issue comments, model cards or code.
@@ -32,9 +34,10 @@ Publishing uploads to the public HuggingFace organization, and inference4j users
 `HuggingFaceModelSource` always resolves `main` and caches on file presence alone, so there is no version gate and no
 rollback.
 
-- **Ask before any command that uploads**, i.e. `python -m exporter run <model>` without `--dry-run` or `--stage-to`,
-  in the same way as git commands. Staging (`--stage-to`, `--dry-run`) and the read-only commands (`list`, `check`,
-  `card`, `contract`, `lock` without `--bootstrap`, `successors`) need no permission.
+- **Publishing needs no separate approval** once the model passes staging and parity: `python -m exporter run
+  <model>` (without `--dry-run` or `--stage-to`) and `publish-card` may run. Commit `exports.lock.json` right after.
+  Ask first only when the issue leaves a decision open (precision, repo layout, licensing) or the change would
+  replace a published contract.
 - **Never publish without staging first** and comparing the contract (see the promotion flow below).
 - **Never overwrite an already-published model** with a different input/output contract (names, dtypes, shapes, label
   order) without the issue explicitly asking for it. Say so in the PR when a contract changes.
