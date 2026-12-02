@@ -15,10 +15,11 @@ from exporter.registry import register
 
 _SOURCE_REPO = "onnx-community/Kokoro-82M-v1.0-ONNX"
 
-# The upstream graph published as model.onnx. The precision is still open (fp32, fp16 or
-# q8); every precision upstream shares the same inputs and outputs.
-_GRAPH = "onnx/model.onnx"
-_PRECISION = "fp32"
+# The upstream graph published as model.onnx: the int8 (q8) graph, chosen by listening against fp32,
+# fp16 and q8f16 (validation/kokoro_validate.py precision). Every precision upstream shares the same
+# inputs and outputs.
+_GRAPH = "onnx/model_quantized.onnx"
+_PRECISION = "q8"
 
 # English voices of Kokoro v1.0 (hexgrad/Kokoro-82M VOICES.md): name -> (gender, grade).
 # `voices/af.bin` upstream is an older 512-row voice that is not part of v1.0; it is skipped.
@@ -115,7 +116,7 @@ try (var synthesizer = KokoroSynthesizer.builder().build()) {
         model_details={
             "Architecture": "StyleTTS 2 with an iSTFTNet decoder, 82M parameters",
             "Release": "Kokoro v1.0 (2025-01-27)",
-            "Precision": f"{_PRECISION.upper()} (`onnx/model.onnx` upstream), opset 20",
+            "Precision": f"{_PRECISION.upper()}, int8 weights (`{_GRAPH}` upstream), opset 20",
             "Inputs": "`input_ids` `[1, T]` int64, `style` `[1, 256]` float32, `speed` `[1]` float32",
             "Output": "`waveform` `[1, N]` float32, mono, 24 kHz",
             "Languages": "English (American `af_*`/`am_*`, British `bf_*`/`bm_*`)",
