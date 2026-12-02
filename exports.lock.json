@@ -2897,6 +2897,126 @@
     },
     "exported_at": "2026-10-11T23:18:18+00:00"
   },
+  "qwen3-vl-2b-instruct": {
+    "repo_id": "inference4j/qwen3-vl-2b-instruct",
+    "source": {
+      "type": "hf",
+      "repo": "onnx-community/Qwen3-VL-2B-Instruct-ONNX",
+      "revision": "5dc9194ba42fa62c2f1440d98a71f7cd5280afe2"
+    },
+    "provenance": "verified",
+    "tracked": {
+      "onnxruntime/cpu_and_mobile/cpu-int4-rtn-block-32/chat_template.jinja": {
+        "size": 5412,
+        "blob_id": "2a65e88d9c09ecee0952c5dcf666a5f37c4a5cf1"
+      },
+      "onnxruntime/cpu_and_mobile/cpu-int4-rtn-block-32/embedding.onnx": {
+        "size": 2804,
+        "sha256": "2e82ae02aee5081838e2c7827062694518f175dea1f938a3606dccab8c936195",
+        "blob_id": "83170bb967b94bc5ea0e5d8bb198fb2e0b309970"
+      },
+      "onnxruntime/cpu_and_mobile/cpu-int4-rtn-block-32/embedding.onnx.data": {
+        "size": 165347328,
+        "sha256": "aa1572cf6c43480eb64e0ba7438e10855331c023f815e964c3e33bf68591a347",
+        "blob_id": "96661ba9cad412d2c08f0a8bfd275e6a75f6af07"
+      },
+      "onnxruntime/cpu_and_mobile/cpu-int4-rtn-block-32/genai_config.json": {
+        "size": 2798,
+        "blob_id": "0a30fff83e0723466d0d2eb4be0fd51e413c3981"
+      },
+      "onnxruntime/cpu_and_mobile/cpu-int4-rtn-block-32/processor_config.json": {
+        "size": 1604,
+        "blob_id": "b411a42bb7b62ed9deb38057c968a616abc44a49"
+      },
+      "onnxruntime/cpu_and_mobile/cpu-int4-rtn-block-32/text.onnx": {
+        "size": 1049186,
+        "sha256": "f98f1165219e1da430481fdb36ef782883a0b8d6d3f96fea964ca8c8cc992934",
+        "blob_id": "fb48b9257aa8d8bacc079274cc34041711000342"
+      },
+      "onnxruntime/cpu_and_mobile/cpu-int4-rtn-block-32/text.onnx.data": {
+        "size": 1075838976,
+        "sha256": "3844b6dbdc41661a448cc3a25e3fe91afbe482fbbb00aea80864e2677e4cb9e5",
+        "blob_id": "1506e012c96c8d5229d4757dc824b11107f3a649"
+      },
+      "onnxruntime/cpu_and_mobile/cpu-int4-rtn-block-32/tokenizer.json": {
+        "size": 12180127,
+        "sha256": "50d6fedc69f49013248f12956b572a7eea1dc248e22e02994a6d18345d1a9466",
+        "blob_id": "b253f7b36c9d35f5e013f31749f58fbd6ee06f73"
+      },
+      "onnxruntime/cpu_and_mobile/cpu-int4-rtn-block-32/tokenizer_config.json": {
+        "size": 694,
+        "blob_id": "fdd8c0d2ba018977624575aec9669896ca5562e8"
+      },
+      "onnxruntime/cpu_and_mobile/cpu-int4-rtn-block-32/vision.onnx": {
+        "size": 2937960,
+        "sha256": "323fdd415deef7e0b132c2d890fdc1e0d1bcd0abfc8d4cfe38f8c3d4cd190eb9",
+        "blob_id": "d53a7fe74e6eba074d383c120f1e8451bd3b8cfb"
+      },
+      "onnxruntime/cpu_and_mobile/cpu-int4-rtn-block-32/vision.onnx.data": {
+        "size": 182714368,
+        "sha256": "40ae658bea42fc384cee0ec073c910c0c867d65636c173959f38d6432d00b715",
+        "blob_id": "ada588804edc02bf07252cf7b808a1308ae0d8b3"
+      }
+    },
+    "published": {
+      "README.md": {
+        "size": 4494,
+        "blob_id": "77d5094de4ab2885a9597dd9265e562aa7c1f557"
+      },
+      "chat_template.jinja": {
+        "size": 5412,
+        "blob_id": "2a65e88d9c09ecee0952c5dcf666a5f37c4a5cf1"
+      },
+      "embedding.onnx": {
+        "size": 2804,
+        "sha256": "2e82ae02aee5081838e2c7827062694518f175dea1f938a3606dccab8c936195",
+        "blob_id": "83170bb967b94bc5ea0e5d8bb198fb2e0b309970"
+      },
+      "embedding.onnx.data": {
+        "size": 165347328,
+        "sha256": "aa1572cf6c43480eb64e0ba7438e10855331c023f815e964c3e33bf68591a347",
+        "blob_id": "96661ba9cad412d2c08f0a8bfd275e6a75f6af07"
+      },
+      "genai_config.json": {
+        "size": 2798,
+        "blob_id": "0a30fff83e0723466d0d2eb4be0fd51e413c3981"
+      },
+      "processor_config.json": {
+        "size": 1603,
+        "blob_id": "c9d027053dcb3da74a5d4d93018464069454b86e"
+      },
+      "text.onnx": {
+        "size": 1049186,
+        "sha256": "f98f1165219e1da430481fdb36ef782883a0b8d6d3f96fea964ca8c8cc992934",
+        "blob_id": "fb48b9257aa8d8bacc079274cc34041711000342"
+      },
+      "text.onnx.data": {
+        "size": 1075838976,
+        "sha256": "3844b6dbdc41661a448cc3a25e3fe91afbe482fbbb00aea80864e2677e4cb9e5",
+        "blob_id": "1506e012c96c8d5229d4757dc824b11107f3a649"
+      },
+      "tokenizer.json": {
+        "size": 12180127,
+        "sha256": "50d6fedc69f49013248f12956b572a7eea1dc248e22e02994a6d18345d1a9466",
+        "blob_id": "b253f7b36c9d35f5e013f31749f58fbd6ee06f73"
+      },
+      "tokenizer_config.json": {
+        "size": 694,
+        "blob_id": "fdd8c0d2ba018977624575aec9669896ca5562e8"
+      },
+      "vision.onnx": {
+        "size": 2937960,
+        "sha256": "323fdd415deef7e0b132c2d890fdc1e0d1bcd0abfc8d4cfe38f8c3d4cd190eb9",
+        "blob_id": "d53a7fe74e6eba074d383c120f1e8451bd3b8cfb"
+      },
+      "vision.onnx.data": {
+        "size": 182714368,
+        "sha256": "40ae658bea42fc384cee0ec073c910c0c867d65636c173959f38d6432d00b715",
+        "blob_id": "ada588804edc02bf07252cf7b808a1308ae0d8b3"
+      }
+    },
+    "exported_at": "2026-12-02T14:59:29+00:00"
+  },
   "resnet50-v1-7": {
     "repo_id": "inference4j/resnet50-v1-7",
     "source": {

@@ -17,6 +17,7 @@ include = ["exporter*"]
 [project.optional-dependencies]
 dev = [
     "pytest>=7.0",
+    "httpx",
 ]
 export = [
     "torch>=2.0.0",
