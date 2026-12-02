@@ -71,6 +71,7 @@ Export and mirror ONNX models for the [inference4j](https://github.com/inference
 | `rtmo-s-coco` | [MMPose RTMO-S COCO checkpoint](https://download.openmmlab.com/mmpose/v1/projects/rtmo/rtmo-s_8xb32-600e_coco-640x640-8db55a59_20231211.pth) (exported, `.venv-rtmo`) | [inference4j/rtmo-s-coco](https://huggingface.co/inference4j/rtmo-s-coco) |
 | `rtmo-m-coco` | [MMPose RTMO-M COCO checkpoint](https://download.openmmlab.com/mmpose/v1/projects/rtmo/rtmo-m_16xb16-600e_coco-640x640-6f4e0306_20231211.pth) (exported, `.venv-rtmo`) | [inference4j/rtmo-m-coco](https://huggingface.co/inference4j/rtmo-m-coco) |
 | `rtmo-l-coco` | [MMPose RTMO-L COCO checkpoint](https://download.openmmlab.com/mmpose/v1/projects/rtmo/rtmo-l_16xb16-600e_coco-640x640-516a421f_20231211.pth) (exported, `.venv-rtmo`) | [inference4j/rtmo-l-coco](https://huggingface.co/inference4j/rtmo-l-coco) |
+| `kokoro-82m-v1.0` | [onnx-community/Kokoro-82M-v1.0-ONNX](https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX) | [inference4j/kokoro-82m-v1.0](https://huggingface.co/inference4j/kokoro-82m-v1.0) |
 
 
 ## Setup
