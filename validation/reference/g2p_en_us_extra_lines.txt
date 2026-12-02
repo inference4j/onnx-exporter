@@ -1,0 +1,115 @@
+# Lines beyond the Harvard sentences for validation/g2p_en_us_fixtures.py: numbers, dates,
+# times, currency, units, names, abbreviations and homographs. One input per line; lines
+# starting with "#" are comments.
+# --- numbers
+There are 7 days in a week and 12 months in a year.
+The stadium holds 68,500 people.
+She counted 1,234,567 grains of sand.
+The answer is 42.
+Pi is roughly 3.14159.
+The temperature dropped to -5 degrees overnight.
+Only 0.5 percent of the samples failed.
+He finished in 3rd place, she came 1st and I was 22nd.
+The 100th anniversary is on the 21st of June.
+Chapter 11 starts on page 304.
+We sold 2.5 million copies.
+The population grew to 8 billion.
+Turn to page 1001.
+The code is 0042.
+Roughly 3/4 of the class passed, and 1/2 of them got an A.
+The ratio was 16:9.
+Add 15 + 27 and you get 42.
+Unemployment fell to 4.2%.
+Room 237 is on the second floor.
+The year 1999 ended quietly, and 2000 began with fireworks.
+In 1066 the battle was fought; in 1492 the voyage began.
+She was born in the 1980s and grew up in the '90s.
+# --- dates and times
+The meeting is on 2026-10-13 at 3:45pm.
+Her birthday is January 5, 1990.
+The deadline is March 3rd.
+We met on 12/25/2024.
+The store opens at 9 a.m. and closes at 5 p.m.
+The train leaves at 07:30 and arrives at 14:05.
+Call me at 10:00 AM on Mon.
+The conference runs from Tue to Thu.
+It happened on Friday, the 13th of October 2023.
+The launch was at 6:00 sharp.
+# --- currency
+The ticket costs $25.
+Lunch was $12.50 for two.
+They raised $24.5B last year.
+The bill came to £30 and €45.
+A coffee is $3.99 and a bagel is $1.25.
+The startup is valued at $1.2M.
+The car cost $35,000.
+He found 50 cents on the floor.
+Prices rose by ¥500.
+# --- units and measures
+The trail is 5 km long.
+The package weighs 2 kg.
+The screen is 27 in wide.
+The processor runs at 3.2 GHz with 16 GB of memory.
+The speed limit is 65 mph.
+Add 250 ml of milk.
+The file is 700 MB.
+# --- phone numbers, addresses, codes
+Call 555-0123 for details.
+Dial 1-800-555-0199 ext. 42.
+She lives at 221B Baker Street.
+The flight number is BA 287.
+The zip code is 94103.
+Use version 2.0.1 of the library.
+Send it to info@example.com.
+Visit www.example.org for more.
+# --- names
+Marie Curie and Pierre Curie shared the prize.
+Ada Lovelace wrote the first algorithm.
+Kevin and Klein went to see Diego and Paul.
+Siobhan, Niamh and Aoife met Joaquin in Dublin.
+Nguyen Van Minh moved to Saigon.
+Wojciech Szczepanski lives in Wroclaw.
+Hiroshi Takahashi works in Nagoya.
+Chukwuemeka Adebayo studied in Lagos.
+Leonardo da Vinci painted in Florence.
+Grace Hopper found a moth in the relay.
+Alan Turing and Claude Shannon met in 1943.
+Srinivasa Ramanujan wrote to G. H. Hardy.
+Emmy Noether proved her theorem in 1915.
+Richard Feynman played the bongos.
+Alice and John visited Worcestershire and Gloucester.
+We drove from Albuquerque to Tucson via Poughkeepsie.
+Reykjavik is colder than Ljubljana.
+# --- abbreviations and titles
+Dr. Smith will see you now.
+Mr. and Mrs. Brown live on Elm St.
+Prof. Johnson teaches at MIT.
+St. Paul St. is closed.
+The meeting is at approx. 3 o'clock.
+Jr. and Sr. are both invited.
+The NASA probe reached Jupiter.
+The FBI and the CIA cooperated.
+I work with the API, the SDK and the CPU.
+The U.S. and the U.K. signed the agreement.
+Please RSVP by Friday, etc.
+It's Acme Inc. versus Globex Corp.
+Mt. Everest is taller than Ft. Knox is old.
+See fig. 3 and vol. 2.
+# --- homographs and context
+I read the book yesterday, and I will read it again tomorrow.
+They record a new record every year.
+The lead singer held a lead pipe.
+We live near a live volcano.
+The wind was too strong to wind the sail.
+She will present the present to him.
+The dove dove into the bushes.
+Please close the door; the store is close.
+He used to live here, and he used the old car.
+An apple, a banana, the orange, and the end.
+# --- contractions, possessives, hyphens
+I can't believe it's not butter.
+They're sure we'd have known if you'd called.
+The children's toys and the dogs' bones.
+James's car is next to Charles' bike.
+A well-known, state-of-the-art, twenty-first-century design.
+The x-ray showed a hair-line fracture.

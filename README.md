@@ -71,6 +71,7 @@ Export and mirror ONNX models for the [inference4j](https://github.com/inference
 | `rtmo-s-coco` | [MMPose RTMO-S COCO checkpoint](https://download.openmmlab.com/mmpose/v1/projects/rtmo/rtmo-s_8xb32-600e_coco-640x640-8db55a59_20231211.pth) (exported, `.venv-rtmo`) | [inference4j/rtmo-s-coco](https://huggingface.co/inference4j/rtmo-s-coco) |
 | `rtmo-m-coco` | [MMPose RTMO-M COCO checkpoint](https://download.openmmlab.com/mmpose/v1/projects/rtmo/rtmo-m_16xb16-600e_coco-640x640-6f4e0306_20231211.pth) (exported, `.venv-rtmo`) | [inference4j/rtmo-m-coco](https://huggingface.co/inference4j/rtmo-m-coco) |
 | `rtmo-l-coco` | [MMPose RTMO-L COCO checkpoint](https://download.openmmlab.com/mmpose/v1/projects/rtmo/rtmo-l_16xb16-600e_coco-640x640-516a421f_20231211.pth) (exported, `.venv-rtmo`) | [inference4j/rtmo-l-coco](https://huggingface.co/inference4j/rtmo-l-coco) |
+| `g2p-en-us` | [PeterReid/graphemes_to_phonemes_en_us](https://huggingface.co/PeterReid/graphemes_to_phonemes_en_us) (exported) + misaki and CMUdict lexicons | [inference4j/g2p-en-us](https://huggingface.co/inference4j/g2p-en-us) |
 
 
 ## Setup
