@@ -21,6 +21,7 @@ dev = [
 ]
 export = [
     "torch>=2.0.0",
+    "onnxscript>=0.5",  # torch.onnx.export defaults to the dynamo exporter since torch 2.9
     "torchvision>=0.15.0",
     "transformers>=4.36.0,<4.58",
     "optimum[onnxruntime]>=1.17.0",
