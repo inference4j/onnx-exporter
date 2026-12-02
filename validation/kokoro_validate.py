@@ -6,16 +6,17 @@ torch and spaCy, so it runs in its own environment rather than the exporter's .v
     uv venv --python 3.12 .venv-kokoro
     VIRTUAL_ENV=.venv-kokoro uv pip install kokoro==0.9.4 soundfile onnxruntime jiwer "transformers<5"
     .venv-kokoro/bin/python -I validation/kokoro_validate.py parity <staged>/inference4j/kokoro-82m-v1.0 \
-        --fixtures <dir>
+        --fixtures <dir> [--graph onnx/model_quantized.onnx]
     .venv-kokoro/bin/python -I validation/kokoro_validate.py precision <dir>
 
 `parity` checks:
-  1. the mirrored files are byte-identical to upstream (graph, voices) and the voices hold the same
+  1. the mirrored files are byte-identical to upstream (graph given by --graph, voices) and the voices hold the same
      values as hexgrad's original `.pt` voice tensors; config.json's vocab equals hexgrad's;
   2. the upstream graph and the mirrored graph give identical waveforms;
   3. Kokoro's reference pipeline (`KPipeline` + `KModel`, PyTorch) against a minimal reimplementation
      that reads only the mirrored files (config.json vocab and framing, voices/<name>.bin, model.onnx);
-and writes the Java fixture (phonemes, input ids, voice, style row, speed, reference waveform).
+and writes the Java fixture (phonemes, input ids, voice, style row, speed, reference waveform). Each
+fixture waveform is computed twice to check that the graph is deterministic.
 
 `precision` compares the upstream fp32, fp16, q8 and q8f16 graphs: size, CPU latency, similarity to
 fp32 and word error rate after transcription with Whisper.
@@ -63,6 +64,8 @@ WER_SENTENCES = [
     "It is easy to tell the depth of a well.",
     "These days a chicken leg is a rare dish.",
 ]
+# The upstream graph mirrored as model.onnx (exporter/models/kokoro.py _GRAPH).
+DEFAULT_GRAPH = "onnx/model_quantized.onnx"
 PRECISIONS = {
     "fp32": "onnx/model.onnx",
     "fp16": "onnx/model_fp16.onnx",
@@ -206,14 +209,17 @@ def torch_voice(name: str) -> torch.Tensor:
     return torch.load(path, weights_only=True)
 
 
-def parity(model_dir: Path, fixtures: Path | None) -> dict:
+def parity(model_dir: Path, fixtures: Path | None, graph: str = DEFAULT_GRAPH) -> dict:
     torch.set_num_threads(THREADS)
     report: dict = {"onnx_source": f"{ONNX_SOURCE}@{ONNX_REVISION}", "torch_source": f"{TORCH_SOURCE}@{TORCH_REVISION}"}
     cfg = json.loads((model_dir / "config.json").read_text(encoding="utf-8"))
 
     # 1. Files.
-    upstream_graph = Path(hf_hub_download(ONNX_SOURCE, "onnx/model.onnx", revision=ONNX_REVISION))
-    report["graph_identical"] = sha256(upstream_graph) == sha256(model_dir / "model.onnx")
+    precision_label = next(k for k, v in PRECISIONS.items() if v == graph)
+    upstream_graph = Path(hf_hub_download(ONNX_SOURCE, graph, revision=ONNX_REVISION))
+    graph_sha256 = sha256(model_dir / "model.onnx")
+    report["graph"] = graph
+    report["graph_identical"] = sha256(upstream_graph) == graph_sha256
     voices_identical, voices_match_pt = [], []
     for name, meta in cfg["voices"].items():
         up = Path(hf_hub_download(ONNX_SOURCE, f"voices/{name}.bin", revision=ONNX_REVISION))
@@ -242,6 +248,7 @@ def parity(model_dir: Path, fixtures: Path | None) -> dict:
 
         ids, row, style = mirror.frame(phonemes, voice)
         ours = mirror.run(ids, style, speed)
+        again = mirror.run(ids, style, speed)
         theirs = upstream.run(["waveform"], {
             "input_ids": np.array([ids], dtype=np.int64),
             "style": style,
@@ -260,6 +267,7 @@ def parity(model_dir: Path, fixtures: Path | None) -> dict:
             "phoneme_count": len(phonemes), "style_row": row, "input_ids": ids,
             "upstream_vs_mirror_max_abs_diff": float(np.max(np.abs(ours - theirs))) if len(ours) == len(theirs) else None,
             "upstream_vs_mirror_identical": bool(np.array_equal(ours, theirs)),
+            "mirror_run_to_run_identical": bool(np.array_equal(ours, again)),
             "pipeline_vs_mirror": compare(ref_audio, ours),
             # KModel draws random noise for its harmonic source, so two PyTorch runs differ too.
             "torch_run_to_run": compare(torch_audio, torch_again.numpy()),
@@ -283,11 +291,16 @@ def parity(model_dir: Path, fixtures: Path | None) -> dict:
                 "reference_pipeline_samples": int(len(ref_audio)),
             })
     report["cases"] = cases
+    report["deterministic"] = all(c["mirror_run_to_run_identical"] for c in cases)
 
     if fixtures is not None:
         (fixtures / "kokoro-82m-v1.0.json").write_text(json.dumps({
             "model": "inference4j/kokoro-82m-v1.0",
-            "source": f"{ONNX_SOURCE}@{ONNX_REVISION} onnx/model.onnx (fp32)",
+            "source": f"{ONNX_SOURCE}@{ONNX_REVISION} {graph} ({precision_label})",
+            "graph": "model.onnx",
+            "precision": precision_label,
+            "graph_sha256": graph_sha256,
+            "deterministic": report["deterministic"],
             "sample_rate": SAMPLE_RATE,
             "generated_with": f"onnxruntime {ort.__version__}, CPU, intra_op_num_threads={THREADS}",
             "waveform_format": "raw little-endian float32, mono; .wav is 16-bit PCM for listening",
@@ -375,11 +388,13 @@ def main() -> None:
     p.add_argument("model_dir", type=Path)
     p.add_argument("--fixtures", type=Path)
     p.add_argument("--report", type=Path)
+    p.add_argument("--graph", default=DEFAULT_GRAPH, choices=sorted(PRECISIONS.values()),
+                   help="upstream graph mirrored as model.onnx (default: %(default)s)")
     q = sub.add_parser("precision")
     q.add_argument("out_dir", type=Path)
     args = parser.parse_args()
     if args.cmd == "parity":
-        report = parity(args.model_dir, args.fixtures)
+        report = parity(args.model_dir, args.fixtures, args.graph)
         summary = {k: v for k, v in report.items() if k != "cases"}
         print(json.dumps(summary, indent=2))
         if args.report:
