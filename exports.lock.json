@@ -322,6 +322,130 @@
     },
     "exported_at": null
   },
+  "bge-reranker-v2-m3": {
+    "repo_id": "inference4j/bge-reranker-v2-m3",
+    "source": {
+      "type": "hf",
+      "repo": "onnx-community/bge-reranker-v2-m3-ONNX",
+      "revision": "6f5ff65298512715a1e669753bc754d2bc8f367b"
+    },
+    "provenance": "verified",
+    "tracked": {
+      "config.json": {
+        "size": 848,
+        "blob_id": "3eae9b124f6d5bc1aa368cc9ce7c4d5dfc151f5f"
+      },
+      "onnx/model_int8.onnx": {
+        "size": 570727094,
+        "sha256": "912fc1215c2dbff6499700534bd8d31253af01573861abbfc43afd1fab6cce5d",
+        "blob_id": "5bc01f3edbc35d07e4d98d49438ca6f21e7ba435"
+      },
+      "special_tokens_map.json": {
+        "size": 964,
+        "blob_id": "b1879d702821e753ffe4245048eee415d54a9385"
+      },
+      "tokenizer.json": {
+        "size": 17082900,
+        "sha256": "8bf8afbfd11306bd872018c53bfdf2e160a56f8edbcf49933324404791c148d3",
+        "blob_id": "4984563afe51548a549b60c19c57499042d29004"
+      },
+      "tokenizer_config.json": {
+        "size": 1203,
+        "blob_id": "95bd7c849ee6a47d5c92805af18d187239c1ba4a"
+      }
+    },
+    "published": {
+      "README.md": {
+        "size": 3948,
+        "blob_id": "e73e54f9256ecdc53e12c718aca236daa76ea1e8"
+      },
+      "config.json": {
+        "size": 848,
+        "blob_id": "3eae9b124f6d5bc1aa368cc9ce7c4d5dfc151f5f"
+      },
+      "model.onnx": {
+        "size": 570727094,
+        "sha256": "912fc1215c2dbff6499700534bd8d31253af01573861abbfc43afd1fab6cce5d",
+        "blob_id": "5bc01f3edbc35d07e4d98d49438ca6f21e7ba435"
+      },
+      "special_tokens_map.json": {
+        "size": 964,
+        "blob_id": "b1879d702821e753ffe4245048eee415d54a9385"
+      },
+      "tokenizer.json": {
+        "size": 17082900,
+        "sha256": "8bf8afbfd11306bd872018c53bfdf2e160a56f8edbcf49933324404791c148d3",
+        "blob_id": "4984563afe51548a549b60c19c57499042d29004"
+      },
+      "tokenizer_config.json": {
+        "size": 1203,
+        "blob_id": "95bd7c849ee6a47d5c92805af18d187239c1ba4a"
+      }
+    },
+    "exported_at": "2026-12-03T01:52:28+00:00"
+  },
+  "bge-reranker-v2-m3-fp16": {
+    "repo_id": "inference4j/bge-reranker-v2-m3-fp16",
+    "source": {
+      "type": "hf",
+      "repo": "onnx-community/bge-reranker-v2-m3-ONNX",
+      "revision": "6f5ff65298512715a1e669753bc754d2bc8f367b"
+    },
+    "provenance": "verified",
+    "tracked": {
+      "config.json": {
+        "size": 848,
+        "blob_id": "3eae9b124f6d5bc1aa368cc9ce7c4d5dfc151f5f"
+      },
+      "onnx/model_fp16.onnx": {
+        "size": 1136209678,
+        "sha256": "9b26f9185d2d26051f724c9fc3565e5d9614a9dd459b784c806c246232a70fe3",
+        "blob_id": "dc8da346621db240cd874cba17611a576bd129cf"
+      },
+      "special_tokens_map.json": {
+        "size": 964,
+        "blob_id": "b1879d702821e753ffe4245048eee415d54a9385"
+      },
+      "tokenizer.json": {
+        "size": 17082900,
+        "sha256": "8bf8afbfd11306bd872018c53bfdf2e160a56f8edbcf49933324404791c148d3",
+        "blob_id": "4984563afe51548a549b60c19c57499042d29004"
+      },
+      "tokenizer_config.json": {
+        "size": 1203,
+        "blob_id": "95bd7c849ee6a47d5c92805af18d187239c1ba4a"
+      }
+    },
+    "published": {
+      "README.md": {
+        "size": 3798,
+        "blob_id": "9d838d85fcb7cd202fd52a4c3a7f055dd606f742"
+      },
+      "config.json": {
+        "size": 848,
+        "blob_id": "3eae9b124f6d5bc1aa368cc9ce7c4d5dfc151f5f"
+      },
+      "model.onnx": {
+        "size": 1136209678,
+        "sha256": "9b26f9185d2d26051f724c9fc3565e5d9614a9dd459b784c806c246232a70fe3",
+        "blob_id": "dc8da346621db240cd874cba17611a576bd129cf"
+      },
+      "special_tokens_map.json": {
+        "size": 964,
+        "blob_id": "b1879d702821e753ffe4245048eee415d54a9385"
+      },
+      "tokenizer.json": {
+        "size": 17082900,
+        "sha256": "8bf8afbfd11306bd872018c53bfdf2e160a56f8edbcf49933324404791c148d3",
+        "blob_id": "4984563afe51548a549b60c19c57499042d29004"
+      },
+      "tokenizer_config.json": {
+        "size": 1203,
+        "blob_id": "95bd7c849ee6a47d5c92805af18d187239c1ba4a"
+      }
+    },
+    "exported_at": "2026-12-03T01:52:29+00:00"
+  },
   "clip-vit-base-patch32": {
     "repo_id": "inference4j/clip-vit-base-patch32",
     "source": {
