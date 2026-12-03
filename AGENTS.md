@@ -43,6 +43,18 @@ rollback.
   order) without the issue explicitly asking for it. Say so in the PR when a contract changes.
 - **Never use `--all` to publish.**
 
+## Dependency Sources
+
+Since 2026-12-02 Microsoft's `microsoft/onnxruntime` GitHub repository is private while Microsoft investigates
+reported malicious content. Until Microsoft publishes an advisory:
+
+- Install `onnxruntime`, `onnxruntime-genai` and other Microsoft ML packages only from PyPI (Java: Maven Central).
+  Never from GitHub releases, forks or other mirrors.
+- Keep the versions already pinned in `pyproject.toml` and the model venvs. Do not upgrade them, and pin the version of
+  any new dependency.
+- Do not install `agent-framework` (PyPI 1.26.1 and 1.26.2 shipped a credential stealer on 2026-11-17).
+- Check the hash of a newly downloaded wheel against PyPI before using it.
+
 ## Repository Layout
 
 ```
