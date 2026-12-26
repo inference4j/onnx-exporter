@@ -45,15 +45,16 @@ rollback.
 
 ## Dependency Sources
 
-Since 2026-12-02 Microsoft's `microsoft/onnxruntime` GitHub repository is private while Microsoft investigates
-reported malicious content. Until Microsoft publishes an advisory:
+On 2026-12-10 Microsoft published its security advisory restoring `microsoft/onnxruntime` and related repos to public
+visibility and confirming official PyPI and Maven Central releases were unaffected (only four Nov 16–17 `1.33.0.dev`
+nightly wheels were unauthorized, built from clean source with no malicious content, and blocked). The version freeze
+is lifted; keep these standing dependency rules:
 
-- Install `onnxruntime`, `onnxruntime-genai` and other Microsoft ML packages only from PyPI (Java: Maven Central).
-  Never from GitHub releases, forks or other mirrors.
-- Keep the versions already pinned in `pyproject.toml` and the model venvs. Do not upgrade them, and pin the version of
-  any new dependency.
-- Do not install `agent-framework` (PyPI 1.26.1 and 1.26.2 shipped a credential stealer on 2026-11-17).
-- Check the hash of a newly downloaded wheel against PyPI before using it.
+- Install `onnxruntime`, `onnxruntime-genai` and other Microsoft ML packages only from official PyPI releases (Java:
+  Maven Central). Never from nightly feeds, forks, or unofficial mirrors.
+- Keep dependencies pinned in `pyproject.toml` and the model venvs, and pin the version of any new dependency.
+- Do not install `agent-framework` 1.26.1 or 1.26.2 (credential stealer shipped 2026-11-17).
+- Check the hash of a newly downloaded wheel against PyPI when bumping versions.
 
 ## Repository Layout
 
