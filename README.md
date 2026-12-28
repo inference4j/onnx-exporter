@@ -78,6 +78,7 @@ Export and mirror ONNX models for the [inference4j](https://github.com/inference
 | `trocr-base-handwritten` | [microsoft/trocr-base-handwritten](https://huggingface.co/microsoft/trocr-base-handwritten) (exported) | [inference4j/trocr-base-handwritten](https://huggingface.co/inference4j/trocr-base-handwritten) |
 | `trocr-small-printed` | [microsoft/trocr-small-printed](https://huggingface.co/microsoft/trocr-small-printed) (exported) | [inference4j/trocr-small-printed](https://huggingface.co/inference4j/trocr-small-printed) |
 | `trocr-base-printed` | [microsoft/trocr-base-printed](https://huggingface.co/microsoft/trocr-base-printed) (exported) | [inference4j/trocr-base-printed](https://huggingface.co/inference4j/trocr-base-printed) |
+| `gliclass-v4-edge` | [knowledgator/gliclass-v4-edge](https://huggingface.co/knowledgator/gliclass-v4-edge) | [inference4j/gliclass-v4-edge](https://huggingface.co/inference4j/gliclass-v4-edge) |
 
 
 ## Setup

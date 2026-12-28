@@ -63,3 +63,4 @@ from exporter.models import g2p_en_us  # noqa: F401
 from exporter.models import kokoro  # noqa: F401
 from exporter.models import bge_reranker_v2_m3  # noqa: F401
 from exporter.models import trocr  # noqa: F401
+from exporter.models import gliclass_v4_edge  # noqa: F401
