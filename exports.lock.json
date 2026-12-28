@@ -4296,6 +4296,351 @@
     },
     "exported_at": "2026-02-24T15:26:19+00:00"
   },
+  "trocr-base-handwritten": {
+    "repo_id": "inference4j/trocr-base-handwritten",
+    "source": {
+      "type": "hf",
+      "repo": "microsoft/trocr-base-handwritten",
+      "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406"
+    },
+    "provenance": "inferred",
+    "tracked": {
+      "config.json": {
+        "size": 4165,
+        "blob_id": "77ca481534a03a5050a452b5e66eeb6b33655cef"
+      },
+      "generation_config.json": {
+        "size": 190,
+        "blob_id": "209d1d39a6767d115b4ebff7ba46fe9c1739e90e"
+      },
+      "merges.txt": {
+        "size": 456318,
+        "blob_id": "226b0752cac7789c48f0cb3ec53eda48b7be36cc"
+      },
+      "model.safetensors": {
+        "size": 1333384464,
+        "sha256": "25a40cddc7e6120140a3d5b9e3dd3878a92ada7b4f312953ab22edc19c2a5acc",
+        "blob_id": "c8611b22d3db7757407a9cc21e561e25ccec3361"
+      },
+      "preprocessor_config.json": {
+        "size": 224,
+        "blob_id": "f6f37e38a43eb75f83f8413557dd71ec2168185b"
+      },
+      "pytorch_model.bin": {
+        "size": 1333508485,
+        "sha256": "d1091e5a98ff3b31cddcaa21423171be74e6d270128896e9edd0f6394e2a9978",
+        "blob_id": "50085edc519c71f5b0db55443764e60ab7373bfb"
+      },
+      "special_tokens_map.json": {
+        "size": 772,
+        "blob_id": "e97d1993365bb21c88f390e8703e4c1af564821f"
+      },
+      "tokenizer_config.json": {
+        "size": 1118,
+        "blob_id": "8a1587ff662748498a14db272b5c3eb58ec7da95"
+      },
+      "vocab.json": {
+        "size": 898822,
+        "blob_id": "0a39732b2d8be8e493cab3da68b68cc3e28221de"
+      }
+    },
+    "published": {
+      "README.md": {
+        "size": 5305,
+        "blob_id": "ddba7cba541eb9e590bdc502a78ab47f0183b0b1"
+      },
+      "config.json": {
+        "size": 1469,
+        "blob_id": "5159bbbeed7fc355db0eb8363846b912d44e7a91"
+      },
+      "decoder_model.onnx": {
+        "size": 1195473954,
+        "sha256": "27f874af2be047af17fede8756e56712d1e2823a6fd04882d5702524cfb654ee",
+        "blob_id": "041498c5856c98fd251e25464e3833056aa20075"
+      },
+      "decoder_with_past_model.onnx": {
+        "size": 1119784941,
+        "sha256": "e13888bb21510b4a1fefb47eeabf198be02badc15a88b21e7722b930a79959d9",
+        "blob_id": "97dc5c79c3a56d31cf5bbdfc56e85978eddb4e05"
+      },
+      "encoder_model.onnx": {
+        "size": 344423943,
+        "sha256": "4bdad49638695e632ba8623f7fbb006b9f6a1563071db9f79a2592ae004dceca",
+        "blob_id": "fe977980a8e741c8f8dc43475014b768b3067ca1"
+      },
+      "generation_config.json": {
+        "size": 185,
+        "blob_id": "e05641bfd1df1e7f820ab5d7bb797a2200e783df"
+      },
+      "merges.txt": {
+        "size": 456318,
+        "blob_id": "226b0752cac7789c48f0cb3ec53eda48b7be36cc"
+      },
+      "preprocessor_config.json": {
+        "size": 351,
+        "blob_id": "db8e9ee926c8ae4c08c6d0c30e8183d8266ae51f"
+      },
+      "vocab.json": {
+        "size": 798293,
+        "blob_id": "4ebe4bb3f3114daf2e4cc349f24873a1175a35d7"
+      }
+    },
+    "exported_at": "2026-12-27T21:37:52+00:00"
+  },
+  "trocr-base-printed": {
+    "repo_id": "inference4j/trocr-base-printed",
+    "source": {
+      "type": "hf",
+      "repo": "microsoft/trocr-base-printed",
+      "revision": "93450be3f1ed40a930690d951ef3932687cc1892"
+    },
+    "provenance": "inferred",
+    "tracked": {
+      "config.json": {
+        "size": 4126,
+        "blob_id": "f8ab62765e1cf93efbd327b8b2817433158212bd"
+      },
+      "generation_config.json": {
+        "size": 190,
+        "blob_id": "209d1d39a6767d115b4ebff7ba46fe9c1739e90e"
+      },
+      "merges.txt": {
+        "size": 456318,
+        "blob_id": "226b0752cac7789c48f0cb3ec53eda48b7be36cc"
+      },
+      "model.safetensors": {
+        "size": 1333384464,
+        "sha256": "1cf4a6eedab26afaaf505f1c7f73d9634944924dbd1ed049d569db98039cd596",
+        "blob_id": "cc21eac0a07b170e481075dee3669ec4512e3278"
+      },
+      "preprocessor_config.json": {
+        "size": 224,
+        "blob_id": "f6f37e38a43eb75f83f8413557dd71ec2168185b"
+      },
+      "pytorch_model.bin": {
+        "size": 1333508485,
+        "sha256": "a67665277b31df7da142e76e5247d2f464d9914cd5ccf7edaf83c1e79547a130",
+        "blob_id": "31f68c331acf699d93cf18a1bbb2bb3dac34c7ab"
+      },
+      "special_tokens_map.json": {
+        "size": 772,
+        "blob_id": "e97d1993365bb21c88f390e8703e4c1af564821f"
+      },
+      "tokenizer_config.json": {
+        "size": 1118,
+        "blob_id": "8a1587ff662748498a14db272b5c3eb58ec7da95"
+      },
+      "vocab.json": {
+        "size": 898822,
+        "blob_id": "0a39732b2d8be8e493cab3da68b68cc3e28221de"
+      }
+    },
+    "published": {
+      "README.md": {
+        "size": 5525,
+        "blob_id": "9ae2245cc49d1e660ac021dd643fa20b64114e36"
+      },
+      "config.json": {
+        "size": 1430,
+        "blob_id": "3ef709cf5ab4146e1a0c8a4ef149346eeaef811f"
+      },
+      "decoder_model.onnx": {
+        "size": 1195473954,
+        "sha256": "17dbc772ce2be5e9f3032415e14013aba501c4741deb16f7ccf27cec39d5a0c6",
+        "blob_id": "7274089a60484821a9644b8c914b9dfe357f9883"
+      },
+      "decoder_with_past_model.onnx": {
+        "size": 1119784941,
+        "sha256": "4fe52e01445f6e249a3b1c2889476c14aaa10fc4eac039aa6232eeca27418414",
+        "blob_id": "1ddb520df555050f032d3be92bcc63faacc64eff"
+      },
+      "encoder_model.onnx": {
+        "size": 344423943,
+        "sha256": "1b4d8785df49d6428a5107dcee1d98e853d8b433dc39b447d2d701be9b93b775",
+        "blob_id": "9ee658177b3b149053dd5112132448119d5e338d"
+      },
+      "generation_config.json": {
+        "size": 185,
+        "blob_id": "e05641bfd1df1e7f820ab5d7bb797a2200e783df"
+      },
+      "merges.txt": {
+        "size": 456318,
+        "blob_id": "226b0752cac7789c48f0cb3ec53eda48b7be36cc"
+      },
+      "preprocessor_config.json": {
+        "size": 351,
+        "blob_id": "db8e9ee926c8ae4c08c6d0c30e8183d8266ae51f"
+      },
+      "vocab.json": {
+        "size": 798293,
+        "blob_id": "4ebe4bb3f3114daf2e4cc349f24873a1175a35d7"
+      }
+    },
+    "exported_at": "2026-12-27T21:39:20+00:00"
+  },
+  "trocr-small-handwritten": {
+    "repo_id": "inference4j/trocr-small-handwritten",
+    "source": {
+      "type": "hf",
+      "repo": "microsoft/trocr-small-handwritten",
+      "revision": "b4648cfa171985a6745f37ddd637e98c0da958ac"
+    },
+    "provenance": "inferred",
+    "tracked": {
+      "config.json": {
+        "size": 4211,
+        "blob_id": "1e12191191977ca7b70d39b8aa7ab10080c751d4"
+      },
+      "generation_config.json": {
+        "size": 190,
+        "blob_id": "209d1d39a6767d115b4ebff7ba46fe9c1739e90e"
+      },
+      "preprocessor_config.json": {
+        "size": 272,
+        "blob_id": "8acdb9d2d64bc6a881a04d3682f2a696bce75492"
+      },
+      "pytorch_model.bin": {
+        "size": 245933041,
+        "sha256": "1b83102cbc1520dee1c3937ac334da83da18cf4683d46ebd1bd4e93ebe584dd7",
+        "blob_id": "50aa711ddf5bb06a0b269e5cd4e5f03323f58691"
+      },
+      "sentencepiece.bpe.model": {
+        "size": 1356293,
+        "sha256": "6f5e2fefcf793761a76a6bfb8ad35489f9c203b25557673284b6d032f41043f4",
+        "blob_id": "2988af09106cf46332ebaabaf0a6d7ef4319f69e"
+      },
+      "special_tokens_map.json": {
+        "size": 238,
+        "blob_id": "9c1c545f1d1782ef68980dd2da0d08c4608ba7a6"
+      },
+      "tokenizer_config.json": {
+        "size": 327,
+        "blob_id": "9fa50ec37ab9f93c5f9d90e65827d3af0d5d4043"
+      }
+    },
+    "published": {
+      "README.md": {
+        "size": 5868,
+        "blob_id": "c7dc40ccff90aa9d0d2cff2903422909453a05ef"
+      },
+      "config.json": {
+        "size": 1480,
+        "blob_id": "ffd97576795bdb078b5dc535ddf5476c37779dc7"
+      },
+      "decoder_model.onnx": {
+        "size": 158797190,
+        "sha256": "9a26e62142ae44b1a937e2a72040177bbc5d2c3cae2f81861ae9c6307295f49d",
+        "blob_id": "230a72faa01353327bd09c49f1ff5f120d8a79f5"
+      },
+      "decoder_with_past_model.onnx": {
+        "size": 154016117,
+        "sha256": "5516896eab4632269f6c37ec751c5fa10cb2ce05dde69bfc318313ef2b28d7bd",
+        "blob_id": "e3d0f4792b35bced1f5054e483248c9b826c67fb"
+      },
+      "encoder_model.onnx": {
+        "size": 87433589,
+        "sha256": "8eb2d63cf8e53be95182630eea8720f2fec66447ebddff5e8501a6e709caf15a",
+        "blob_id": "a49db69ee73b4c590129621c730d01179ccc24a1"
+      },
+      "generation_config.json": {
+        "size": 185,
+        "blob_id": "e05641bfd1df1e7f820ab5d7bb797a2200e783df"
+      },
+      "preprocessor_config.json": {
+        "size": 411,
+        "blob_id": "ccdd06ccb556c83d425b66e4ec63d03932204952"
+      },
+      "tokenizer.json": {
+        "size": 4494705,
+        "blob_id": "04b0326d6eebdda2b7c67832c24de37dcc838ee2"
+      }
+    },
+    "exported_at": "2026-12-27T21:35:23+00:00"
+  },
+  "trocr-small-printed": {
+    "repo_id": "inference4j/trocr-small-printed",
+    "source": {
+      "type": "hf",
+      "repo": "microsoft/trocr-small-printed",
+      "revision": "04e994ab854b0089d4929f48c2b4dbe2ce78a340"
+    },
+    "provenance": "inferred",
+    "tracked": {
+      "config.json": {
+        "size": 4211,
+        "blob_id": "1e12191191977ca7b70d39b8aa7ab10080c751d4"
+      },
+      "generation_config.json": {
+        "size": 190,
+        "blob_id": "209d1d39a6767d115b4ebff7ba46fe9c1739e90e"
+      },
+      "model.safetensors": {
+        "size": 245839136,
+        "sha256": "49350a39968df83e5a1adc90fc0ede02ff247671aed70b842af350fd4a7103f3",
+        "blob_id": "f4089084547f17789079c32791d19b5a9466fec9"
+      },
+      "preprocessor_config.json": {
+        "size": 272,
+        "blob_id": "8acdb9d2d64bc6a881a04d3682f2a696bce75492"
+      },
+      "pytorch_model.bin": {
+        "size": 245933041,
+        "sha256": "159af16f37cabaed74eb4c950994b4958811b9f815e85a6dced10220ec550635",
+        "blob_id": "e23fd5ff6ac0bfeebeee60b26800796508056811"
+      },
+      "sentencepiece.bpe.model": {
+        "size": 1356293,
+        "sha256": "6f5e2fefcf793761a76a6bfb8ad35489f9c203b25557673284b6d032f41043f4",
+        "blob_id": "2988af09106cf46332ebaabaf0a6d7ef4319f69e"
+      },
+      "special_tokens_map.json": {
+        "size": 238,
+        "blob_id": "9c1c545f1d1782ef68980dd2da0d08c4608ba7a6"
+      },
+      "tokenizer_config.json": {
+        "size": 327,
+        "blob_id": "9fa50ec37ab9f93c5f9d90e65827d3af0d5d4043"
+      }
+    },
+    "published": {
+      "README.md": {
+        "size": 5782,
+        "blob_id": "53ba4af72f064166a0c75eacca772cc59d5de844"
+      },
+      "config.json": {
+        "size": 1480,
+        "blob_id": "ffd97576795bdb078b5dc535ddf5476c37779dc7"
+      },
+      "decoder_model.onnx": {
+        "size": 158797190,
+        "sha256": "ad70a1671d14f4953ca95b8768ffef03ddfce92942c604853c38ddcf841fafe7",
+        "blob_id": "5fe6fb7dd35354557477013603e58c244b9b530f"
+      },
+      "decoder_with_past_model.onnx": {
+        "size": 154016117,
+        "sha256": "17f4b3518d2ebd98aa5a101bec748fb9697281a2e965d45860bc6456843e9db8",
+        "blob_id": "7c4ad4e3850338359b8770f5fcddbfe645107010"
+      },
+      "encoder_model.onnx": {
+        "size": 87433589,
+        "sha256": "b73a3322455d1c90b51948c4a2a4c4be8b75623dd15774aa69d4df143a1fdca7",
+        "blob_id": "9f227c931871ca665f46a5032aefe4828df3c8b8"
+      },
+      "generation_config.json": {
+        "size": 185,
+        "blob_id": "e05641bfd1df1e7f820ab5d7bb797a2200e783df"
+      },
+      "preprocessor_config.json": {
+        "size": 411,
+        "blob_id": "ccdd06ccb556c83d425b66e4ec63d03932204952"
+      },
+      "tokenizer.json": {
+        "size": 4494705,
+        "blob_id": "04b0326d6eebdda2b7c67832c24de37dcc838ee2"
+      }
+    },
+    "exported_at": "2026-12-27T21:36:49+00:00"
+  },
   "wav2vec2-base-960h": {
     "repo_id": "inference4j/wav2vec2-base-960h",
     "source": {
